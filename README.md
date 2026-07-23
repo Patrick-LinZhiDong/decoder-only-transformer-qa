@@ -28,8 +28,6 @@ The model learns to predict the next token at each position and can generate ans
 ├── theory.md                         # Theoretical explanation of MLE, KL, and causal masking
 ├── qa_transformer_best_checkpoint.pt
 ├── qa_transformer_final_checkpoint.pt
-├── qa_transformer_checkpoint.pt
-└── qa_transformer_dropout_checkpoint.pt
 ```
 
 ## Dataset
